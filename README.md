@@ -4,7 +4,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Nandan-Upadhyaya&label=Profile%20views&color=0e75b6&style=flat" alt="Nandan-Upadhyaya" /> </p>
 
 
-- 🔭 I’m currently working on **WatermarkGAN : A Comprehensive Framework for Text-based Image Synthesis, Quality Analysis and Watermark Embedding**
+- 🔭 I’m currently working in **Questkart**
 
 - 🌱 Exploring current technologies and trends.
 
